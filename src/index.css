@@ -1,0 +1,22 @@
+/* src/index.css — zastąp całą zawartość */
+
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+/* src/index.css */
+:root {
+  /* Płynna czcionka: min 1rem, skalowanie 1vw + 0.5rem, max 1.125rem [cite: 88] */
+  --font-body: clamp(1rem, 1vw + 0.5rem, 1.125rem);
+  --font-h1: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+body {
+  font-size: var(--font-body);
+  margin: 0;
+  overflow-x: hidden; /* Zabezpieczenie przed przewijaniem w poziomie [cite: 161] */
+}
+
+h1 { font-size: var(--font-h1); }
