@@ -21,6 +21,7 @@ const TodoItem: React.FC<TodoItemProps> = ({ todo, onToggle, onDelete }) => {
       transition: 'all 0.2s ease'
     }}>
       <input
+                aria-label="checkbox"
         type="checkbox"
         checked={todo.completed}
         onChange={() => onToggle(todo.id)}
